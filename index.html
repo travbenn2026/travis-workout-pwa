@@ -553,7 +553,7 @@ var TRACK_EX=[
   'Neutral Grip Deadlift','Barbell Hip Thrust','KB Swing','Seated Calf Raise',
   // Push
   'Barbell Bench Press (Flat)','Seated Overhead Press','Incline Press','Lateral Raise',
-  'SA Overhead Tricep Extension','Perfect Push-Ups',
+  'SA Overhead Tricep Extension','Perfect Push-Ups','Standing Chest Press','Close Grip Barbell Bench Press','Half Kneeling Overhead Press','Standing Overhead Press','Incline Chest Fly','Decline Chest Fly',
   // Pull
   'Weighted Pull-Up','Chest-Supported Row','Neutral Grip Lat Pulldown','Face Pull','Seated Row','Middle Chest Fly',
   // Arms
@@ -1213,6 +1213,7 @@ var EXERCISE_ALTS={
   ],
   'Barbell Hip Thrust':[
     {n:'Resisted Glute Bridge',tr:'Resisted Glute Bridge',note:'Tonal · Same pattern, more stable'},
+    {n:'KB Swing',tr:'KB Swing',note:'50 lb kettlebell · Explosive hip snap instead of a strict squeeze'},
   ],
   'Barbell Bent Over Row':[
     {n:'Seated Row',tr:'Seated Row',note:'Tonal · Horizontal pull, mid-back focus'},
@@ -1232,10 +1233,92 @@ var EXERCISE_ALTS={
   'Face Pull':[
     {n:'Reverse Fly',tr:'Reverse Fly',note:'Tonal · Rear delts, light, full arc'},
     {n:'W Hold',tr:'W Hold',note:'Tonal · 2-sec hold at contraction'},
+    {n:'Y Pull',tr:'Y Pull',note:'Tonal · Lower traps + rear delts, same posture-focused intent'},
   ],
   'Chest-Supported Row':[
     {n:'SA Bent Over Row',tr:'SA Bent Over Row',note:'Tonal · Single arm, longer ROM'},
     {n:'Seated Row',tr:'Seated Row',note:'Tonal · Cable horizontal pull'},
+  ],
+  'Back Squat':[
+    {n:'Goblet Squat',tr:'Goblet Squat',note:'Tonal · Dumbbell held at chest, cable assist — lighter and more knee-friendly than the bar'},
+    {n:'Bulgarian Split Squat',tr:'Bulgarian Split Squat',note:'Tonal · Unilateral, rear foot elevated — quad-dominant without axial bar loading'},
+  ],
+  'Resisted Calf Raise':[
+    {n:'Seated Calf Raise',tr:'Seated Calf Raise',note:'Bench seated, DBs on knees — soleus-biased, bent-knee alternative to the standing version'},
+  ],
+  'Cable Crunch':[
+    {n:'Hanging Knee Raise',tr:'Hanging Knee Raise',note:'REP PU-1100 · Hip flexion from a dead hang instead of spinal flexion on the cable'},
+    {n:'Weighted Incline Sit-Up',tr:'Weighted Incline Sit-Up',note:'Incline bench · Loaded sit-up, full spinal flexion'},
+  ],
+  'Barbell Bench Press (Flat)':[
+    {n:'Standing Chest Press',tr:'Standing Chest Press',note:'Tonal · Handles, standing — constant cable tension if the bar/bench is tied up'},
+    {n:'Close Grip Barbell Bench Press',tr:'Close Grip Barbell Bench Press',note:'Same barbell setup, hands just inside shoulder width — shifts load to triceps'},
+  ],
+  'Seated Overhead Press':[
+    {n:'Half Kneeling Overhead Press',tr:'Half Kneeling Overhead Press',note:'Tonal · Half kneeling, single arm — anti-rotation core demand added to the press'},
+    {n:'Standing Overhead Press',tr:'Standing Overhead Press',note:'Tonal · Standing, both handles — more core stability than seated'},
+  ],
+  'Incline Press':[
+    {n:'Incline Chest Fly',tr:'Incline Chest Fly',note:'Tonal · Same bench angle, isolation instead of a press — easier on a cranky shoulder'},
+    {n:'Barbell Bench Press (Flat)',tr:'Barbell Bench Press (Flat)',note:'Flat angle instead of incline, if the Nighthawk setup isn’t available'},
+  ],
+  'Lateral Raise':[
+    {n:'Upright Row',tr:'Upright Row',note:'Tonal · Different resistance curve, same side-delt emphasis'},
+    {n:'Front Raise',tr:'Front Raise',note:'Tonal · Shifts emphasis to front delt for a session'},
+  ],
+  'Perfect Push-Ups':[
+    {n:'Standing Chest Press',tr:'Standing Chest Press',note:'Tonal · Handles, standing — use if the push-up handles/vest aren’t handy'},
+    {n:'Barbell Bench Press (Flat)',tr:'Barbell Bench Press (Flat)',note:'Barbell fallback, same horizontal press pattern'},
+  ],
+  'Neutral Grip Lat Pulldown':[
+    {n:'X Pulldown',tr:'X Pulldown',note:'Tonal · Wide lat sweep, crossing pattern'},
+    {n:'Straight Arm Pulldown',tr:'Straight Arm Pulldown',note:'Tonal · Lat isolation, no elbow flexion'},
+  ],
+  'Hanging Knee Raise':[
+    {n:'Cable Crunch',tr:'Cable Crunch',note:'Tonal · Kneeling, spinal flexion against cable instead of hanging hip flexion'},
+    {n:'Weighted Incline Sit-Up',tr:'Weighted Incline Sit-Up',note:'Incline bench · Loaded sit-up if the bar is busy'},
+  ],
+  'Seated Bicep Curl':[
+    {n:'Incline Curl',tr:'Incline Curl',note:'Tonal custom · Bench at 45-60°, long-head stretch emphasis'},
+    {n:'DB Alternating Curl',tr:'DB Alternating Curl',note:'Dumbbells · Standing, alternating arms'},
+    {n:'Seated Alt Bicep Curl',tr:'Seated Alt Bicep Curl',note:'Tonal · Seated, alternating arms instead of both together'},
+  ],
+  'Y Pull':[
+    {n:'Face Pull',tr:'Face Pull',note:'Tonal · Pull to eye level with external rotation — similar rear-delt/posture focus'},
+    {n:'Reverse Fly',tr:'Reverse Fly',note:'Tonal · Rear delts, light, full arc'},
+  ],
+  'Neutral Grip Deadlift':[
+    {n:'Barbell RDL',tr:'Barbell RDL',note:'Hip hinge from the top instead of a full pull from the floor'},
+    {n:'RDL',tr:'RDL',note:'Tonal · Handle variation of the hinge — weight is per side, not combined'},
+  ],
+  'KB Swing':[
+    {n:'Barbell Hip Thrust',tr:'Barbell Hip Thrust',note:'Same superset partner — strict glute drive instead of an explosive hip snap'},
+    {n:'Resisted Glute Bridge',tr:'Resisted Glute Bridge',note:'Tonal · Same pattern, more stable, no ballistic element'},
+  ],
+  'Middle Chest Fly':[
+    {n:'Incline Chest Fly',tr:'Incline Chest Fly',note:'Tonal · Upper pec emphasis'},
+    {n:'Decline Chest Fly',tr:'Decline Chest Fly',note:'Tonal · Lower pec emphasis'},
+  ],
+  'Seated Row':[
+    {n:'Chest-Supported Row',tr:'Chest-Supported Row',note:'Tonal custom · Chest down on the incline — zero lower-back fatigue'},
+    {n:'SA Bent Over Row',tr:'SA Bent Over Row',note:'Tonal · Single arm, longer ROM'},
+  ],
+  'Seated Alt Bicep Curl':[
+    {n:'DB Alternating Curl',tr:'DB Alternating Curl',note:'Dumbbells · Standing, full supination each rep'},
+    {n:'Seated Bicep Curl',tr:'Seated Bicep Curl',note:'Tonal · Both arms together instead of alternating'},
+  ],
+  'Tricep Kickback':[
+    {n:'Tricep Extension',tr:'Tricep Extension',note:'Tonal · Cable pushdown, bilateral, constant tension instead of peak-contraction isolation'},
+    {n:'SA Overhead Tricep Extension',tr:'SA Overhead Tricep Extension',note:'Tonal · Long head, overhead stretch — different tricep head emphasis'},
+  ],
+  'Wood Chop':[
+    {n:'Seated Pallof Press',tr:'Seated Pallof Press',note:'Tonal · Anti-rotation hold instead of rotational power — same obliques, different demand'},
+  ],
+  'Side Plank':[
+    {n:'Lateral Bridge with Rotation',tr:'Lateral Bridge with Rotation',note:'Bodyweight · Same side-plank hold, add a reach-through rotation under the body each rep'},
+  ],
+  'Dead Bug':[
+    {n:'Bird Dog',tr:'Bird Dog',note:'Bodyweight · Quadruped version of the same anti-extension/anti-rotation pattern'},
   ],
 };
 function getEffectiveEx(r,di){
