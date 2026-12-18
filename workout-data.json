@@ -308,6 +308,13 @@
         "weight": 82,
         "reps": 8,
         "e1rm": 104
+      },
+      {
+        "date": "Oct 13",
+        "ts": 1791894942329,
+        "weight": 89,
+        "reps": 10,
+        "e1rm": 119
       }
     ],
     "Skull Crusher": [
@@ -540,6 +547,13 @@
         "weight": 30,
         "reps": 12,
         "e1rm": 42
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791749332323,
+        "weight": 30,
+        "reps": 15,
+        "e1rm": 42
       }
     ],
     "Weighted Chin-Up": [
@@ -655,6 +669,13 @@
       {
         "date": "Sep 22",
         "ts": 1790076846772,
+        "weight": 43,
+        "reps": 8,
+        "e1rm": 54
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791813072335,
         "weight": 43,
         "reps": 8,
         "e1rm": 54
@@ -817,6 +838,13 @@
         "ts": 1790861991795,
         "weight": 260,
         "reps": 15,
+        "e1rm": 364
+      },
+      {
+        "date": "Oct 13",
+        "ts": 1791895123503,
+        "weight": 260,
+        "reps": 14,
         "e1rm": 364
       }
     ],
@@ -1143,6 +1171,13 @@
         "weight": 201,
         "reps": 5,
         "e1rm": 235
+      },
+      {
+        "date": "Oct 13",
+        "ts": 1791893093217,
+        "weight": 224,
+        "reps": 5,
+        "e1rm": 261
       }
     ],
     "SA Bent Over Row": [
@@ -1384,6 +1419,13 @@
         "weight": 35,
         "reps": 12,
         "e1rm": 49
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791749330882,
+        "weight": 32,
+        "reps": 12,
+        "e1rm": 45
       }
     ],
     "Reverse Grip Bicep Curl": [
@@ -1600,6 +1642,13 @@
         "weight": 43,
         "reps": 10,
         "e1rm": 57
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791813075443,
+        "weight": 43,
+        "reps": 10,
+        "e1rm": 57
       }
     ],
     "Incline DB Curl": [
@@ -1733,6 +1782,13 @@
         "weight": 82,
         "reps": 8,
         "e1rm": 104
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791748082934,
+        "weight": 78,
+        "reps": 10,
+        "e1rm": 104
       }
     ],
     "Lateral Raise": [
@@ -1840,6 +1896,13 @@
         "weight": 24,
         "e1rm": 34,
         "date": "Aug 25"
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791749335111,
+        "weight": 22,
+        "reps": 12,
+        "e1rm": 31
       }
     ],
     "W Hold": [
@@ -2002,6 +2065,13 @@
         "weight": 162,
         "reps": 8,
         "e1rm": 205
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791811961677,
+        "weight": 191,
+        "reps": 6,
+        "e1rm": 229
       }
     ],
     "Barbell OHP": [
@@ -2526,6 +2596,13 @@
         "weight": 113,
         "reps": 12,
         "e1rm": 158
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791813630062,
+        "weight": 125,
+        "reps": 12,
+        "e1rm": 175
       }
     ],
     "Seated Overhead Press": [
@@ -2663,6 +2740,13 @@
         "weight": 86,
         "reps": 12,
         "e1rm": 120
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791814312570,
+        "weight": 105,
+        "reps": 12,
+        "e1rm": 147
       }
     ],
     "Seated Pallof Press": [
@@ -2801,6 +2885,13 @@
         "e1rm": 120,
         "mode": "smartflex",
         "peak": 108
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791748444685,
+        "weight": 81,
+        "reps": 12,
+        "e1rm": 113
       }
     ],
     "X Pulldown": [
@@ -2896,6 +2987,13 @@
         "weight": 118,
         "reps": 8,
         "e1rm": 149
+      },
+      {
+        "date": "Oct 12",
+        "ts": 1791812192490,
+        "weight": 119,
+        "reps": 8,
+        "e1rm": 151
       }
     ],
     "Shoulder Shrug": [
@@ -3074,6 +3172,20 @@
         "weight": 85,
         "reps": 8,
         "e1rm": 108
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791748081489,
+        "weight": 73,
+        "reps": 10,
+        "e1rm": 97
+      },
+      {
+        "date": "Oct 13",
+        "ts": 1791894143104,
+        "weight": 85,
+        "reps": 8,
+        "e1rm": 108
       }
     ],
     "Hanging Knee Raise": [
@@ -3234,6 +3346,13 @@
         "weight": 46,
         "reps": 12,
         "e1rm": 64
+      },
+      {
+        "date": "Oct 11",
+        "ts": 1791748443330,
+        "weight": 41,
+        "reps": 12,
+        "e1rm": 57
       }
     ]
   },
@@ -4070,9 +4189,49 @@
     "p2w12_d4": {
       "date": "Oct 10",
       "ts": 1791643429620
+    },
+    "p2w12_d5": {
+      "date": "Oct 11",
+      "ts": 1791750971540
+    },
+    "p2w13_d0": {
+      "date": "Oct 12",
+      "ts": 1791814998379,
+      "tonal": {
+        "volume": 36673,
+        "work": 68.6,
+        "cals": 523,
+        "avgHr": 123,
+        "maxHr": 146,
+        "duration": 64
+      }
+    },
+    "p2w13_d1": {
+      "date": "Oct 13",
+      "ts": 1791895546396,
+      "tonal": {
+        "volume": 14591,
+        "work": 33.2,
+        "cals": 357,
+        "avgHr": 123,
+        "maxHr": 155,
+        "duration": 47
+      }
+    },
+    "p2w21_d0": {
+      "date": "Dec 7",
+      "ts": 1796681605155
+    },
+    "p2w21_d3": {
+      "date": "Dec 10",
+      "ts": 1796954330277
+    },
+    "p2w21_d4": {
+      "date": "Dec 11",
+      "ts": 1797003866008
     }
   },
-  "lastSaved": "2026-10-10T14:44:22.121Z",
+  "lastSaved": "2026-12-18T20:22:28.640Z",
   "version": 1,
   "seeded": true
 }
